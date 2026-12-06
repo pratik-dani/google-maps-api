@@ -1,0 +1,88 @@
+{
+  "params": {
+    "business_id": "0x60188b88b7d8f7ab:0x2133080e9923eaac"
+  },
+  "response": {
+    "items": [
+      {
+        "review_source": "Google",
+        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kVUxXTmpaamhNWjFac016WTVSMjlqUVRCb1VYYxAB",
+        "rating": 5,
+        "timestamp": 1779471094452,
+        "author_name": "Morrison Club",
+        "author_profile_photo": "https://lh3.googleusercontent.com/a/ACg8ocJF-Ib2eYybKWaoZMIAn47reD5rxh5Cc-CNaYQODntxn9kX=s64-c-rp-mo-ba12-br100",
+        "author_link": "https://www.google.com/maps/contrib/107559088492219844621/reviews?hl=en-GB",
+        "author_id": "107559088492219844621",
+        "author_review_count": 262,
+        "author_reviews_link": "https://www.google.com/maps/contrib/107559088492219844621/reviews?hl=en-GB",
+        "author_photo_count": 660,
+        "review_text": [
+          "A must do! Easy access via Yamanote line > Shibuya > exit Hachiko exit and walk to the 41 or 42 bus (suica card OK) then four stops to Sugekari Elem Sch > once off the bus make a left at the light and you will be there!  Easy!Helpful staff …"
+        ],
+        "review_language": [
+          "en"
+        ],
+        "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kVUxXTmpaamhNWjFac016WTVSMjlqUVRCb1VYYxAB",
+        "images": [
+          "https://lh3.googleusercontent.com/grass-cs/AABkmLeLk44jk7e8NcHU11nrWo8TaAxaWPpggIQxhj72l8lpFzguD509WqvhomqwlA71-Ad-aItFcEVQ9qpsmX2vpOiQ-swHq6osvbqUqrdmBB9IVyKTcft00DA5FlQLXfUxPQ6gJ0xT7wWIXf5B=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/AABkmLdVp-0Gg26URrdLFxaj71T87IpW-pJaO9POEB2tEfk1yYSNNj6JNtFRfvqZGRGwXe50B_8D1QYbHkJjvjhznrmAEilg4xUjisHduie2hPQBSvRcFy7jhowLZgeNZYeoE5nbvz79haJIQ0A=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/AABkmLfhJfq2uJprt9qwE-U7P5U9VXZeAz5jjD5tKrOAkfR4HWzcuXv7ZpNF6w5GT_FciLl9ViugWdTsoIgp0XAd3mIor1RzFWebRti26HxzPjgTOOPzQQmhqDhmq6CxWKKPseK0t3oK-hUVHdFd=k-no"
+        ],
+        "is_google_review": true
+      },
+      {
+        "review_source": "Google",
+        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tveFgyNWpZMVo1UTFsdldsWnlYM05CVVVoS2VHYxAB",
+        "rating": 5,
+        "timestamp": 1780515949145,
+        "author_name": "Milky Way",
+        "author_profile_photo": "https://lh3.googleusercontent.com/a-/ALV-UjUqWYFI6k9ktaaWRfxzBHlZg3k_d2GWztzz3wCKGCizumxMPRM=s64-c-rp-mo-ba12-br100",
+        "author_link": "https://www.google.com/maps/contrib/105311584163359390623/reviews?hl=en-GB",
+        "author_id": "105311584163359390623",
+        "author_review_count": 74,
+        "author_reviews_link": "https://www.google.com/maps/contrib/105311584163359390623/reviews?hl=en-GB",
+        "author_photo_count": 472,
+        "review_text": [
+          "My visit to Starbucks Reserve Tokyo was one of the highlights of my trip to Japan. The building itself is stunning, with a unique design, spacious interior, and a warm atmosphere that makes you want to stay for hours. Every floor offers a d…"
+        ],
+        "review_language": [
+          "en"
+        ],
+        "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tveFgyNWpZMVo1UTFsdldsWnlYM05CVVVoS2VHYxAB",
+        "images": [
+          "https://lh3.googleusercontent.com/grass-cs/AABkmLeE-Su_fjU1QN8TG7sQw6WTzoNnC432GYSyV-UbRAT3sMN0ilaJt2Q9bezqIZ7UxkTWSXNRBsiJ0m3jWHbwrK2APUi7umchpE6jZz1Gta2uBBjIHFca_Nto24ktSKDXkwKx32MlwmHyE8bb=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/AABkmLd2i_n3nKbGYX39yeAPTXtaZoPIcdw8JGBlYrxWoCstEviQ7Hqy450DOmpHw4TfCWG-dRei0-vUL-RBtfJienaQEPdAJHqrRZoqquSmG-vIohaebR3p6VCXF9-6NA_KHLwwDaCU253t768=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/AABkmLeEPdh6dBDgw_2eecwS5EGR92EZrjQLJ2cmXVI0uP2UAUOq7cZIGfP0Ua-MmrHMNq-vZeNGTNHxFPUrI-O-wOsljoziaEQpw0MT9kGJB5i3rxLSfZm8H9VTJ9HzOHnzi5IiMO4xxOX7MJyo=k-no"
+        ],
+        "is_google_review": true
+      },
+      {
+        "review_source": "Google",
+        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CUVRUQnBWbGhsTWpCZlZqVmZWbEZWVURWck1tYxAB",
+        "rating": 5,
+        "timestamp": 1780745518227,
+        "author_name": "Quinn'z Land",
+        "author_profile_photo": "https://lh3.googleusercontent.com/a-/ALV-UjVii8yVMSTv2m8A0DakO82hLclUs-lPVCDFhNTRAy-TYC5vZMB9Xg=s64-c-rp-mo-ba12-br100",
+        "author_link": "https://www.google.com/maps/contrib/107251942493929815386/reviews?hl=en-GB",
+        "author_id": "107251942493929815386",
+        "author_review_count": 574,
+        "author_reviews_link": "https://www.google.com/maps/contrib/107251942493929815386/reviews?hl=en-GB",
+        "author_photo_count": 5639,
+        "review_text": [
+          "I knew by heart that all Starbucks Japan stores are great, but this was otherworldly greatness. Since it was off-peak season, we didn’t have to wait at all and just got seated immediately. There were lots of available seats and we’d love an…"
+        ],
+        "review_language": [
+          "en"
+        ],
+        "review_link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CUVRUQnBWbGhsTWpCZlZqVmZWbEZWVURWck1tYxAB",
+        "images": [
+          "https://lh3.googleusercontent.com/grass-cs/AABkmLfExEYrG5-Ij7RbKPlb7rl3hHbgTxsjTbFaVp9nLp9dsxtasE0a8tzIXBLieQdfomFj8_Mbdrhc-KsfvaycEpwx1j2VAM3Dn-BsABiDb3r-Q0Q64tEANszf4T25PIQ6mAB2hMOuYX0V2EI=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/AABkmLeLGgI9rv8YkJuv04DEflWjQ-SVfEHRiw_gimzRyxmqmROh19HuTJ4EFPC-HZoR2C9Pan7uBx1kz7Dr2cpt1MWpjTMFTxgixYMAB8L0w21GPEFnO8riQPFgF0ZSWzQHQL6cBx4GuBZu3RhD=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/AABkmLfN1uMZbkLmGhGl9kDSVqvwkudi4u0yfliznza342Mfv0T2Qx1b-CBeja_1SS0iPe85qGspU0JaYLxbvAQpYgnAuJwWYW0TgRUBKDl4112syibgwprHTlFemeTnk7b7MEcpONLapNOAIvHs=k-no"
+        ],
+        "is_google_review": true
+      }
+    ],
+    "nextPage": "CjEIARIpCgoAP7_LADY2____EhBrFsVuDgXaYeq0lg4AAAAAGgn92PQCY8g0lvwYACIA"
+  }
+}

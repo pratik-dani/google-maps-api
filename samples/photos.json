@@ -1,0 +1,24 @@
+{
+  "params": {
+    "business_id": "0x8640b88f75b395a3:0x8771a1c312c0bd48"
+  },
+  "response": {
+    "items": [
+      {
+        "photo_id": "FAVWmNogdK7Nl1GaukbT1Q",
+        "photo_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=FAVWmNogdK7Nl1GaukbT1Q&cb_client=search.gws-prod.grass&w=211&h=120&yaw=64.66943&pitch=-0.6887878&thumbfov=100",
+        "photo_url_large": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=FAVWmNogdK7Nl1GaukbT1Q&cb_client=search.gws-prod.grass&w=211&h=120&yaw=64.66943&pitch=-0.6887878&thumbfov=100"
+      },
+      {
+        "photo_id": "CIABIhAUB6Uz-xScWipvzvueLpvK",
+        "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdznDwKEblADOdGuQ9ltzumIrigkGL-Zfq1Q6JLAUYsGr1MEQEIkoowkrG4uX0WI-BckrzD11eRdrmQfa-pBfRYIuVa3tR2ElHXkqUL6jzObp2IiQcc3sv62jM3pVvKdiLRP0T-uwLFPCHh=w140-h186-k-no",
+        "photo_url_large": "https://lh3.googleusercontent.com/grass-cs/AABkmLdznDwKEblADOdGuQ9ltzumIrigkGL-Zfq1Q6JLAUYsGr1MEQEIkoowkrG4uX0WI-BckrzD11eRdrmQfa-pBfRYIuVa3tR2ElHXkqUL6jzObp2IiQcc3sv62jM3pVvKdiLRP0T-uwLFPCHh=w2000-h1100-k-no"
+      },
+      {
+        "photo_id": "CIABIhCuWv-BmsDcrO-PGt89NiSV",
+        "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLMGsxp07h60EBEhC_JiTtXjfAy9EclxvNAJJvI3LewsBcxi_pQE81A_NOxrwByEhxCYfB3C9Z3xV3UYfJ1m5lZvRPttR7J2fFq7Ld6jlQkZb2iC-iYtwUsa56efyJaXgQu4Tm_KjvxYKd=w147-h86-k-no",
+        "photo_url_large": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLMGsxp07h60EBEhC_JiTtXjfAy9EclxvNAJJvI3LewsBcxi_pQE81A_NOxrwByEhxCYfB3C9Z3xV3UYfJ1m5lZvRPttR7J2fFq7Ld6jlQkZb2iC-iYtwUsa56efyJaXgQu4Tm_KjvxYKd=w2000-h1100-k-no"
+      }
+    ]
+  }
+}

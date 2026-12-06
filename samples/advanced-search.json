@@ -1,0 +1,236 @@
+{
+  "params": {
+    "query": "coffee shops in Berlin",
+    "zoom": "13",
+    "lat": "52.52",
+    "lon": "13.405",
+    "limit": "5",
+    "hl": "en",
+    "gl": "de"
+  },
+  "response": {
+    "items": [
+      {
+        "name": "Refinery High End Coffee",
+        "review_count": 1226,
+        "rating": 4.6,
+        "website": "http://refinerycoffee.de/",
+        "domain": "refinerycoffee.de",
+        "latitude": 52.5213117,
+        "longitude": 13.3849173,
+        "business_id": "0x47a851c22fb742f5:0x8a7132a78b12d689",
+        "subtypes": [
+          "Coffee shop"
+        ],
+        "district": "Mitte",
+        "full_address": "Albrechtstraße 11B, 10117 Berlin",
+        "timezone": "Europe/Berlin",
+        "short_description": "Hip cafe for artisan brews & light meals",
+        "full_description": "Specialty coffee, sandwiches & cakes, plus vegan options, in a chic, minimalist venue.",
+        "owner_id": "103043081374570463550",
+        "owner_name": "Refinery High End Coffee (Owner)",
+        "owner_link": "https://maps.google.com/maps/contrib/103043081374570463550",
+        "order_link": "https://www.google.com/searchviewer/42?cvd=CLw_EicKJeICIjIgEhkiF9LX29IPEQoNL2cvMTFiN2ZmanZ6MBgAOgMI8A0%3D&g2lbs=ALtlIY3q6gBLgOqC7nCmbdTJP3PJZeZ5IRtZxxIXKiUbXv8lWFidxqMHEGfYeka-nW68MvyJ42eY&hl=en-DE&gl=de&fo_m=MfohQo559jFvMUOzJVpjPL1YMfZ3bIn…",
+        "google_mid": "/g/11b7ffjvz0",
+        "phone_numbers": [
+          "030 30874491"
+        ],
+        "place_id": "ChIJ9UK3L8JRqEcRidYSi6cycYo=",
+        "photos_sample": [
+          {
+            "photo_id": "CIHM0ogKEICAgID4xKTofA",
+            "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2mYSfcSs5TGcrfK0b5NT3FrLbedJPHO-6qO0L1tEgrDzqJvKX4WojaqON6CLQ8Av2vAA5Yvt_2LMGGPOvEgFAkgkFF4OZ5OsmJAsVP_QzcBgRLpZSUTEmXhk5xQpNG07KjCiV=w132-h86-k-no",
+            "photo_url_large": "https://lh5.googleusercontent.com/p/CIHM0ogKEICAgID4xKTofA?w3024-h3024-k-no",
+            "latitude": 52.52131172395045,
+            "longitude": 13.384917315285591,
+            "type": "photo"
+          }
+        ],
+        "opening_hours": [
+          {
+            "day": "Thursday",
+            "hours": [
+              "8 am–6 pm"
+            ],
+            "date": "2026-11-12",
+            "special_hours": false
+          },
+          {
+            "day": "Friday",
+            "hours": [
+              "8 am–6 pm"
+            ],
+            "date": "2026-11-13",
+            "special_hours": false
+          },
+          {
+            "day": "Saturday",
+            "hours": [
+              "9 am–6 pm"
+            ],
+            "date": "2026-11-14",
+            "special_hours": false
+          }
+        ],
+        "current_status": "Open · Closes 6 pm",
+        "neighborhood": "Mitte",
+        "street_address_alt": "Albrechtstraße 11B",
+        "street_address_full": "Albrechtstraße 11B",
+        "city": "Berlin",
+        "zip_code": "10117",
+        "country_code": "DE",
+        "attributes": {
+          "accessibility": {
+            "Wheelchair-accessible entrance": true,
+            "Wheelchair-accessible seating": true,
+            "Wheelchair-accessible car park": false
+          }
+        }
+      },
+      {
+        "name": "LAP COFFEE",
+        "review_count": 850,
+        "rating": 4.7,
+        "website": "http://www.lap.coffee/",
+        "domain": "lap.coffee",
+        "latitude": 52.5276603,
+        "longitude": 13.4035268,
+        "business_id": "0x47a851a1ec492b65:0x7278957b3be019cd",
+        "subtypes": [
+          "Coffee shop"
+        ],
+        "district": "Mitte",
+        "full_address": "Rosenthaler Str. 62, 10119 Berlin",
+        "timezone": "Europe/Berlin",
+        "owner_id": "115109303632688768538",
+        "owner_name": "LAP COFFEE (Owner)",
+        "owner_link": "https://maps.google.com/maps/contrib/115109303632688768538",
+        "order_link": "https://www.google.com/searchviewer/42?cvd=CLw_EicKJeICIjIgEhkiF9LX29IPEQoNL2cvMTFrcWc2bXpzZxgCOgMI8A0%3D&g2lbs=ALtlIY1EF10jwoobtvRoQzzbGFRgudL56030yvn6nCAOu8Dau1tBQqEgNd0poDdzoCLgErSh23EZ&hl=en-DE&gl=de&fo_m=MfohQo559jFvMUOzJVpjPL1YMfZ3bIn…",
+        "google_mid": "/g/11kqg6mzsg",
+        "place_id": "ChIJZStJ7KFRqEcRzRngO3uVeHI=",
+        "photos_sample": [
+          {
+            "photo_id": "CIHM0ogKEICAgIDnzfe5zQE",
+            "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5pUrkOad6ozqd5tXkCZRbPiTHGZj3RRBPpxXIkQpClq4oLRfi_hHkQ0Pi9spS29C8x6iyMOAelPTtpwL7acVoqLiMeKEH87cVA2T0pPZc-0gduQuOhbCuQimgdE-aDtwGgwTq=w86-h114-k-no",
+            "photo_url_large": "https://lh5.googleusercontent.com/p/CIHM0ogKEICAgIDnzfe5zQE?w3024-h3024-k-no",
+            "latitude": 52.527660318525136,
+            "longitude": 13.403526750342158,
+            "type": "photo"
+          }
+        ],
+        "opening_hours": [
+          {
+            "day": "Thursday",
+            "hours": [
+              "7:30 am–6 pm"
+            ],
+            "date": "2026-11-12",
+            "special_hours": false
+          },
+          {
+            "day": "Friday",
+            "hours": [
+              "7:30 am–6 pm"
+            ],
+            "date": "2026-11-13",
+            "special_hours": false
+          },
+          {
+            "day": "Saturday",
+            "hours": [
+              "9 am–6 pm"
+            ],
+            "date": "2026-11-14",
+            "special_hours": false
+          }
+        ],
+        "current_status": "Open · Closes 6 pm",
+        "neighborhood": "Mitte",
+        "street_address_alt": "Rosenthaler Str. 62",
+        "street_address_full": "Rosenthaler Str. 62",
+        "city": "Berlin",
+        "zip_code": "10119",
+        "country_code": "DE",
+        "attributes": {
+          "accessibility": {
+            "Wheelchair-accessible car park": false
+          }
+        }
+      },
+      {
+        "name": "Oslo Kaffebar",
+        "review_count": 1569,
+        "rating": 4.5,
+        "website": "http://www.oslokaffebar.co/",
+        "domain": "oslokaffebar.co",
+        "latitude": 52.530989399999996,
+        "longitude": 13.3867522,
+        "business_id": "0x47a851ec3719886f:0x90e70c53cc4e0306",
+        "subtypes": [
+          "Coffee shop",
+          "Cafe",
+          "Espresso bar"
+        ],
+        "district": "Mitte",
+        "full_address": "Eichendorffstraße 13, 10115 Berlin",
+        "timezone": "Europe/Berlin",
+        "short_description": "Specialty coffee, homemade sweets & art",
+        "full_description": "Hip hangout with wooden accents, offering house-roasted coffee & gourmet cookies, plus art displays.",
+        "owner_id": "113308032152437439436",
+        "owner_name": "Oslo Kaffebar (Owner)",
+        "owner_link": "https://maps.google.com/maps/contrib/113308032152437439436",
+        "google_mid": "/g/11g_m79rj",
+        "place_id": "ChIJb4gZN-xRqEcRBgNOzFMM55A=",
+        "photos_sample": [
+          {
+            "photo_id": "CIHM0ogKEICAgIDMhe2Z-wE",
+            "photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwL9xJmFo-fh6u4OCRfb_MquY1uce92usrXrm4T0ie3Z0WDqr9QqaFBugFS0MOFLE5e9to7qx8fax0I-ouxNNL0qc7brq3PLhB0vbeVtmGzxpT9ApQCuQbQlE2YaRc0TYHuClh_g=w114-h86-k-no",
+            "photo_url_large": "https://lh5.googleusercontent.com/p/CIHM0ogKEICAgIDMhe2Z-wE?w3024-h3024-k-no",
+            "latitude": 52.531014255423734,
+            "longitude": 13.386785430404784,
+            "type": "photo"
+          }
+        ],
+        "opening_hours": [
+          {
+            "day": "Thursday",
+            "hours": [
+              "8 am–7 pm"
+            ],
+            "date": "2026-11-12",
+            "special_hours": false
+          },
+          {
+            "day": "Friday",
+            "hours": [
+              "8 am–7 pm"
+            ],
+            "date": "2026-11-13",
+            "special_hours": false
+          },
+          {
+            "day": "Saturday",
+            "hours": [
+              "9 am–7 pm"
+            ],
+            "date": "2026-11-14",
+            "special_hours": false
+          }
+        ],
+        "current_status": "Open · Closes 7 pm",
+        "neighborhood": "Mitte",
+        "street_address_alt": "Eichendorffstraße 13",
+        "street_address_full": "Eichendorffstraße 13",
+        "city": "Berlin",
+        "zip_code": "10115",
+        "country_code": "DE",
+        "attributes": {
+          "accessibility": {
+            "Wheelchair-accessible entrance": true,
+            "Wheelchair-accessible seating": true
+          }
+        }
+      }
+    ]
+  }
+}

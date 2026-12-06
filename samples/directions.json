@@ -1,0 +1,130 @@
+{
+  "params": {
+    "origin": "New York, NY",
+    "destination": "Boston, MA"
+  },
+  "response": {
+    "search_metadata": {
+      "id": "dir_6adc464a5c317",
+      "status": "Success",
+      "created_at": "2026-10-24T05:46:50.377652Z",
+      "engine": "google_maps_directions"
+    },
+    "search_parameters": {
+      "engine": "google_maps_directions",
+      "start_addr": "New York, NY",
+      "end_addr": "Boston, MA",
+      "travel_mode": "driving"
+    },
+    "places_info": [
+      {
+        "address": "New York, NY",
+        "data_id": "",
+        "gps_coordinates": {
+          "latitude": 0,
+          "longitude": 0
+        }
+      },
+      {
+        "address": "Boston, MA",
+        "data_id": "",
+        "gps_coordinates": {
+          "latitude": 0,
+          "longitude": 0
+        }
+      }
+    ],
+    "directions": [
+      {
+        "travel_mode": "Driving",
+        "via": "I-90 E",
+        "distance": 346882,
+        "duration": 13584,
+        "formatted_distance": "216 miles",
+        "formatted_duration": "3 hr 46 min",
+        "extensions": [
+          "This route has tolls."
+        ],
+        "trips": [
+          {
+            "travel_mode": "Driving",
+            "distance": 346882,
+            "duration": 13584,
+            "formatted_distance": "346.9 km",
+            "formatted_duration": "3 hr 46 min",
+            "details": [
+              "…",
+              "…",
+              "…"
+            ]
+          }
+        ],
+        "duration_in_traffic": 12969,
+        "formatted_duration_in_traffic": "3 hr 36 min",
+        "typical_duration_range": "3 hr 24 min to 4 hr 13 min"
+      },
+      {
+        "travel_mode": "Driving",
+        "via": "I-95 N",
+        "distance": 377053,
+        "duration": 15084,
+        "formatted_distance": "234 miles",
+        "formatted_duration": "4 hr 11 min",
+        "trips": [
+          {
+            "travel_mode": "Driving",
+            "distance": 377053,
+            "duration": 15083,
+            "formatted_distance": "377.1 km",
+            "formatted_duration": "4 hr 11 min",
+            "details": [
+              "…",
+              "…",
+              "…"
+            ]
+          }
+        ],
+        "duration_in_traffic": 14025,
+        "formatted_duration_in_traffic": "3 hr 54 min",
+        "typical_duration_range": "3 hr 39 min to 4 hr 30 min"
+      },
+      {
+        "travel_mode": "Driving",
+        "via": "CT-15 N and I-90 E",
+        "distance": 344078,
+        "duration": 13629,
+        "formatted_distance": "214 miles",
+        "formatted_duration": "3 hr 47 min",
+        "extensions": [
+          "This route has tolls."
+        ],
+        "trips": [
+          {
+            "travel_mode": "Driving",
+            "distance": 344078,
+            "duration": 13629,
+            "formatted_distance": "344.1 km",
+            "formatted_duration": "3 hr 47 min",
+            "details": [
+              "…",
+              "…",
+              "…"
+            ]
+          }
+        ],
+        "duration_in_traffic": 13383,
+        "formatted_duration_in_traffic": "3 hr 43 min",
+        "typical_duration_range": "3 hr 25 min to 4 hr 20 min"
+      }
+    ],
+    "durations": [
+      {
+        "travel_mode": "Driving",
+        "duration": 13584,
+        "formatted_duration": "3 hr 46 min"
+      }
+    ],
+    "status": "OK",
+    "routes_count": 3
+  }
+}

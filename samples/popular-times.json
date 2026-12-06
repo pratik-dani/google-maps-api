@@ -1,0 +1,162 @@
+{
+  "params": {
+    "business_id": "0x8640b88f75b395a3:0x8771a1c312c0bd48"
+  },
+  "response": {
+    "place": {
+      "business_id": "0x8640b88f75b395a3:0x8771a1c312c0bd48",
+      "name": "El Bolillo",
+      "address": "El Bolillo, 2517 Airline Dr, Houston, TX 77009"
+    },
+    "current_day": "thursday",
+    "current_hour": 7,
+    "live": {
+      "day": "thursday",
+      "hour": 7,
+      "hour_label": "7 AM",
+      "busyness_percent": 40,
+      "label": "Not too busy",
+      "usual_busyness_percent": 27,
+      "usual_label": "Usually not too busy"
+    },
+    "typical_visit_duration": {
+      "text": "10 min",
+      "min_minutes": 10,
+      "max_minutes": 10
+    },
+    "days": [
+      {
+        "day": "monday",
+        "hours": [
+          {
+            "hour": 4,
+            "after_midnight": false,
+            "hour_label": "4 AM"
+          },
+          {
+            "hour": 5,
+            "after_midnight": false,
+            "hour_label": "5 AM",
+            "busyness_percent": 11,
+            "label": "Usually not busy"
+          },
+          {
+            "hour": 6,
+            "after_midnight": false,
+            "hour_label": "6 AM",
+            "busyness_percent": 19,
+            "label": "Usually not busy"
+          }
+        ],
+        "peak_hours": [
+          {
+            "hour": 17,
+            "after_midnight": false,
+            "hour_label": "5 PM",
+            "busyness_percent": 60
+          },
+          {
+            "hour": 18,
+            "after_midnight": false,
+            "hour_label": "6 PM",
+            "busyness_percent": 65
+          },
+          {
+            "hour": 19,
+            "after_midnight": false,
+            "hour_label": "7 PM",
+            "busyness_percent": 62
+          }
+        ]
+      },
+      {
+        "day": "tuesday",
+        "hours": [
+          {
+            "hour": 4,
+            "after_midnight": false,
+            "hour_label": "4 AM"
+          },
+          {
+            "hour": 5,
+            "after_midnight": false,
+            "hour_label": "5 AM",
+            "busyness_percent": 12,
+            "label": "Usually not busy"
+          },
+          {
+            "hour": 6,
+            "after_midnight": false,
+            "hour_label": "6 AM",
+            "busyness_percent": 22,
+            "label": "Usually not too busy"
+          }
+        ],
+        "peak_hours": [
+          {
+            "hour": 17,
+            "after_midnight": false,
+            "hour_label": "5 PM",
+            "busyness_percent": 61
+          },
+          {
+            "hour": 18,
+            "after_midnight": false,
+            "hour_label": "6 PM",
+            "busyness_percent": 66
+          },
+          {
+            "hour": 19,
+            "after_midnight": false,
+            "hour_label": "7 PM",
+            "busyness_percent": 63
+          }
+        ]
+      },
+      {
+        "day": "wednesday",
+        "hours": [
+          {
+            "hour": 4,
+            "after_midnight": false,
+            "hour_label": "4 AM"
+          },
+          {
+            "hour": 5,
+            "after_midnight": false,
+            "hour_label": "5 AM",
+            "busyness_percent": 13,
+            "label": "Usually not busy"
+          },
+          {
+            "hour": 6,
+            "after_midnight": false,
+            "hour_label": "6 AM",
+            "busyness_percent": 21,
+            "label": "Usually not too busy"
+          }
+        ],
+        "peak_hours": [
+          {
+            "hour": 17,
+            "after_midnight": false,
+            "hour_label": "5 PM",
+            "busyness_percent": 55
+          },
+          {
+            "hour": 18,
+            "after_midnight": false,
+            "hour_label": "6 PM",
+            "busyness_percent": 57
+          },
+          {
+            "hour": 19,
+            "after_midnight": false,
+            "hour_label": "7 PM",
+            "busyness_percent": 56
+          }
+        ]
+      }
+    ]
+  }
+}
